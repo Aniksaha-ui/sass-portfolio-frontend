@@ -1,0 +1,1 @@
+export {img_1} from './images/img1.jpg'
