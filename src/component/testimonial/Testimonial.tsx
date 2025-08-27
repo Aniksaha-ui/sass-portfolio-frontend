@@ -10,7 +10,7 @@ const Testimonial = () => {
     },[])
 
     return (
-        <section className="py-5 bg-light">
+        <section className="py-5 bg-dark text-white">
             <div className="container">
                 <h2 className="text-center mb-5">What People Say</h2>
                 <div className="row g-4">

@@ -182,3 +182,92 @@ return testimonials
 
 
 }
+
+export const getServices = () =>{
+  const services = [
+    {
+      id: 1,
+      title: "Web Development",
+      description:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      icon: "fa fa-code",
+      image_url: "https://picsum.photos/id/1015/200/300",
+      price: "100-500",
+      status: 1,
+    },
+    {
+      id: 2,
+      title: "Mobile App Development",
+      description:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      icon: "fa fa-mobile-alt",
+      image_url: "https://picsum.photos/id/1016/200/300",
+      price: "500-1000",
+      status: 1,
+    },
+    {
+      id: 3,
+      title: "UI/UX Design",
+      description:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      icon: "fa fa-paint-brush",
+      image_url: "https://picsum.photos/id/1017/200/300",
+      price: "100-500",
+      status: 1,
+    },
+    {
+      id: 4,
+      title: "Digital Marketing",
+      description:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      icon: "fa fa-bullhorn",
+      image_url: "https://picsum.photos/id/1018/200/300",
+      price: "500-1000",
+      status: 1,
+    },
+  ]
+
+  return services
+}
+
+export const getExperience = () =>{
+  const experiences = [
+    {
+      id: 1,
+      job_title: "Full Stack Developer",
+      company: "Company Name",
+      location: "New York, USA",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      start_date: "2018-01-01",
+      end_date: "2020-01-01",
+      is_current: "0",
+      image_url: "https://picsum.photos/id/1019/200/300",
+      status: 1,
+    },
+    {
+      id: 2,
+      job_title: "UI/UX Designer",
+      company: "Company Name",
+      location: "San Francisco, USA",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      start_date: "2015-01-01",
+      end_date: "2018-01-01",
+      is_current: "0",
+      image_url: "https://picsum.photos/id/1020/200/300",
+      status: 1,
+    },
+    {
+      id: 3,
+      job_title: "Digital Marketing Manager",
+      company: "Company Name",
+      location: "New York, USA",
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.",
+      start_date: "2020-01-01",
+      end_date: "Present",
+      is_current: "1",
+      image_url: "https://picsum.photos/id/1021/200/300",
+      status: 1,
+    },
+  ];
+  return experiences
+}
